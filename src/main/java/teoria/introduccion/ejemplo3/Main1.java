@@ -6,7 +6,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
 
-public class Main {
+public class Main1 {
     public static void main(String[] args) throws FileNotFoundException {
         List<Persona> personas = new ArrayList<>();
         Scanner scanner = new Scanner(new File("ficheros/personas.csv"));
@@ -21,6 +21,7 @@ public class Main {
                 personas.add(persona);
             }
         }
+        scanner.close();  //no olvidar cerrar el Scanner
         personas.forEach(System.out::println);
 
     }

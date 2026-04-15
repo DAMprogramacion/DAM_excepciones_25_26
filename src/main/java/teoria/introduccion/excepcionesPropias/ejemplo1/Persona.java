@@ -1,4 +1,4 @@
-package teoria.introduccion.excepcionesPropias;
+package teoria.introduccion.excepcionesPropias.ejemplo1;
 
 public class Persona {
     private String nombre;
